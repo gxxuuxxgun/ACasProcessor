@@ -1,0 +1,15 @@
+#ifndef B61_H
+#define B61_H
+
+
+#define TVCAS_MODULE_NAME				"B61"
+#define TVCAS_MODULE_COPYRIGHT			"Public Domain"
+#define TVCAS_MODULE_ORIGINAL_FILE_NAME	"B61.tvcas"
+#define TVCAS_MODULE_VERSION			"1.1.0"
+
+#define TVCAS_MODULE_VERSION_MAJOR	1
+#define TVCAS_MODULE_VERSION_MINOR	1
+#define TVCAS_MODULE_VERSION_BUILD	0
+
+
+#endif
